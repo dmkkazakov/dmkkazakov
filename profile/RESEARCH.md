@@ -4,7 +4,7 @@
 
 ## Публичные карточки SSRN
 
-По авторской странице SSRN на 30 октября 2026 года опубликованы шесть работ. Размещение на SSRN не означает научного рецензирования.
+По авторской странице SSRN на 3 декабря 2026 года опубликованы девять работ. Размещение на SSRN не означает научного рецензирования.
 
 | Работа | Публичная карточка | Дата размещения |
 |---|---|---|
@@ -14,12 +14,15 @@
 | Execution-Aware Causal Credit Structuring — кредитование цепочек исполнения | [6504625](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6504625) | 15 апреля 2026 |
 | Robust Graph-Based Credit Risk Profiling — графовый кредитный анализ | [6501604](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6501604) | 15 апреля 2026 |
 | Infrastructure Cash Flow Forecasting with a Bounded Agent Harness | [7666020](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7666020) | 30 октября 2026 |
+| Evidence Constrained Reconstruction of Corporate Groups with MCP and an Agent Harness | [7741319](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741319) | 2 декабря 2026 |
+| Where Does a Large Team’s Work Go? AI Agents, Small Product Teams, and Corporate Lending | [7741425](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741425) | 2 декабря 2026 |
+| When Should a Bank Build a Shared AI Platform? Cost, Resilience, and Delegation in Corporate Lending | [7741499](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741499) | 3 декабря 2026 |
 
 Источник: [профиль автора SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10959908).
 
-## Новая рукопись
+## Материалы исследования
 
-[Evidence Constrained Reconstruction of Corporate Groups with MCP and an Agent Harness](https://github.com/dmkkazakov/group-data-copilot/tree/main/research/mcp_harness): английская и русская версии, код, пять исторических публичных кейсов — МТС, HSBC, Berkshire Hathaway, Tencent и Singtel. Публичная карточка SSRN для этой работы пока не подтверждена; она не включена в число шести работ выше.
+[Evidence Constrained Reconstruction of Corporate Groups with MCP and an Agent Harness](https://github.com/dmkkazakov/group-data-copilot/tree/main/research/mcp_harness): английская и русская версии, код, пять исторических публичных кейсов — МТС, HSBC, Berkshire Hathaway, Tencent и Singtel.
 
 ## Воспроизводимость
 
