@@ -16,7 +16,7 @@
 |---|---|---|
 | **CreditPrice Agent** | Цена корпоративного кредита с учётом заёмщика, отношений с клиентом и состояния баланса банка | [Код и воспроизводимые эксперименты](https://github.com/dmkkazakov/credit-price-agent) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7427102) |
 | **Infra Cashflow Agent** | Помесячный денежный поток инфраструктурного проекта, кассовые разрывы и ограничения финансирования | [Код, сценарии и проверки](https://github.com/dmkkazakov/-infra-cashflow-agent) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7666020) |
-| **Corporate Groups with MCP and an Agent Harness** | Реконструкция корпоративных групп по публичным источникам с проверяемым происхождением утверждений | [Рукопись, пять публичных кейсов и код](https://github.com/dmkkazakov/group-data-copilot/tree/main/research/mcp_harness) |
+| **Corporate Groups with MCP and an Agent Harness** | Реконструкция корпоративных групп по публичным источникам с проверяемым происхождением утверждений | [Рукопись, пять публичных кейсов и код](https://github.com/dmkkazakov/group-data-copilot/tree/main/research/mcp_harness) · [SSRN 7741319](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741319) |
 
 Исследовательские репозитории содержат открытые прототипы. Эксперименты на синтетических данных и разбор публичных раскрытий отдельно обозначены в каждом проекте. Они не являются банковскими производственными системами или подтверждением эффекта у работодателя.
 
@@ -31,6 +31,6 @@
 
 ## Профили
 
-[Хабр Карьера](https://career.habr.com/dmkkazakov) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10959908) · [ORCID](https://orcid.org/0009-0002-6670-3705) · [LinkedIn](https://www.linkedin.com/in/dmkkazakov) · [Telegram](https://t.me/dmkkazakov)
+[Хабр Карьера](https://career.habr.com/dmkkazakov) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10959908) · [Google Scholar](https://scholar.google.com/citations?user=l_XVVHMAAAAJ) · [ORCID](https://orcid.org/0009-0002-6670-3705) · [LinkedIn](https://www.linkedin.com/in/dmkkazakov) · [Telegram](https://t.me/dmkkazakov)
 
 Единый идентификатор: **dmkkazakov**. Английское имя автора: **Dmitry Kazakov**.
