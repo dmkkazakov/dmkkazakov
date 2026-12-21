@@ -4,7 +4,7 @@
 
 ## Публичные карточки SSRN
 
-По авторской странице SSRN на 3 декабря 2026 года опубликованы девять работ. Размещение на SSRN не означает научного рецензирования.
+На 21 декабря 2026 года в профиле автора на SSRN размещено 11 препринтов. Размещение на SSRN не означает научного рецензирования.
 
 | Работа | Публичная карточка | Дата размещения |
 |---|---|---|
@@ -17,6 +17,8 @@
 | Evidence Constrained Reconstruction of Corporate Groups with MCP and an Agent Harness | [7741319](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741319) | 2 декабря 2026 |
 | Where Does a Large Team’s Work Go? AI Agents, Small Product Teams, and Corporate Lending | [7741425](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741425) | 2 декабря 2026 |
 | When Should a Bank Build a Shared AI Platform? Cost, Resilience, and Delegation in Corporate Lending | [7741499](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741499) | 3 декабря 2026 |
+| What Can a Bank Entrust to a Partner's AI Agent? Who Confirms Delivery, who Authorizes Payment, and who Keeps the Savings? | [7780899](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780899) | 14 декабря 2026 |
+| Which AI Project Gets the Next Ruble? Capital Budgeting and Benefit Attribution in Corporate Lending | [7779818](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7779818) | 14 декабря 2026 |
 
 Источник: [профиль автора SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10959908).
 
